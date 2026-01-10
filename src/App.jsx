@@ -1,9 +1,6 @@
-function App() {
-  return (
-    <div className="container w-12/12 text-3xl font-bold text-green-800">
-      <h2 className="font-bold">Namste everyone lets create netflix gpt</h2>
-    </div>
-  );
-}
+import Body from "./components/Body";
 
+function App() {
+  return <Body />;
+}
 export default App;
