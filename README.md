@@ -37,6 +37,20 @@ If you are developing a production application, we recommend using TypeScript wi
 - sign up
 - redux store and user slice
 - updated profile
+- redirect user to login if user is not logged in nad vice vers
+- unsubscribed onauthchange callback
+- Add hard coded value to constant file
+- Regiter for tntb api
+- get access token
+- get data now playing movie data by api
+  got movie list tmdb data bse
+  -custom hook for now playing videos
+- create movie slice
+- update store with movie data
+- fetch data for trailer video
+- update store with trailer video data- planning of main container abd secondry container
+- embeded youtube video
+- telwind css to make look awsome
 
 # Feature
 
