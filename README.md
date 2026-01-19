@@ -21,6 +21,23 @@ If you are developing a production application, we recommend using TypeScript wi
 
 # configure tailwindCSS
 
+- header
+- create routing
+  -login form
+- sign up form
+- form validation
+- useRef hook
+- useRef
+- Form validation
+- Firebase setup
+- Deploy and app hoaisting
+- create signup user in firebase
+- user acount
+- sign in
+- sign up
+- redux store and user slice
+- updated profile
+
 # Feature
 
 - login and signup page
