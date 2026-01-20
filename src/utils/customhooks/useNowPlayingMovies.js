@@ -1,7 +1,7 @@
 import { useDispatch } from "react-redux";
 import { API_OPTIONS } from "../constant";
-import { addNowPlayingMovies } from "../moviesSlice";
 import { useEffect } from "react";
+import { addNowPlayingMovies } from "../moviesSlice";
 
 export const useNowPlayingMovies = () => {
   const dispatch = useDispatch();

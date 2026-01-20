@@ -10,3 +10,5 @@ export const API_OPTIONS = {
       "Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJhNDI5MDZiMzcwMmEwOWIyZDViZjlkZjYzZGViNTRiYSIsIm5iZiI6MTc2ODgxNjc3NC4wNSwic3ViIjoiNjk2ZTAwODY3NzU0ZTk3YzRmMjBkNjg5Iiwic2NvcGVzIjpbImFwaV9yZWFkIl0sInZlcnNpb24iOjF9.R-1W_yrsZmKkJ8vTBV6fny_su0Q21H2-SQQ8q3fqDWs",
   },
 };
+
+export const IMG_CDN = "https://image.tmdb.org/t/p/w200/";
