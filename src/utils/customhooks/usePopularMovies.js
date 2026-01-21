@@ -12,7 +12,6 @@ const usePopularMovies = () => {
     )
       .then((res) => res.json())
       .then((res) => {
-        console.log(res, "Popular movies");
         dispatch(addPopularMovies(res.results));
       })
       .catch((err) => console.error(err));

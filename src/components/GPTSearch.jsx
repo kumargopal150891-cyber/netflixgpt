@@ -6,7 +6,7 @@ import { BACKGROUND_IMAGE_URL } from "../utils/constant";
 const GPTSearch = () => {
   return (
     <div>
-      <div className="absolute -z-20">
+      <div className="fixed -z-20">
         <img src={BACKGROUND_IMAGE_URL} />
       </div>
       <GptSearchBar />
