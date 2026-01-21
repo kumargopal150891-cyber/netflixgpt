@@ -51,6 +51,12 @@ If you are developing a production application, we recommend using TypeScript wi
 - update store with trailer video data- planning of main container abd secondry container
 - embeded youtube video
 - telwind css to make look awsome
+- fetched data for upcoming, trending , popular movies
+- Gpt search page
+- GPt search bar
+- (Feature)Multi language feature in our app \*
+- integrate GPT api
+-
 
 # Feature
 

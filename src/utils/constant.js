@@ -12,3 +12,19 @@ export const API_OPTIONS = {
 };
 
 export const IMG_CDN = "https://image.tmdb.org/t/p/w200/";
+export const BACKGROUND_IMAGE_URL =
+  " https://assets.nflxext.com/ffe/siteui/vlv3/e393bb3f-261f-43d1-99bb-16a157885615/web/IN-en-20260105-TRIFECTA-perspective_2802b120-4b8c-44a5-8fb9-617a728f4ec6_large.jpg";
+export const SUPPORTED_LANGUAGES = [
+  {
+    value: "en-US",
+    label: "English",
+  },
+  {
+    value: "hindi",
+    label: "Hindi",
+  },
+  {
+    value: "spanish",
+    label: "Spanish",
+  },
+];

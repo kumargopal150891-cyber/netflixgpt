@@ -7,7 +7,7 @@ import { auth } from "../utils/firebase";
 import { signInWithEmailAndPassword } from "firebase/auth";
 import { useDispatch } from "react-redux";
 import { addUser } from "../utils/userSlice";
-import { AVTAR_URL } from "../utils/constant";
+import { AVTAR_URL, BACKGROUND_IMAGE_URL } from "../utils/constant";
 
 const Login = () => {
   const dispatch = useDispatch();
@@ -98,7 +98,7 @@ const Login = () => {
     <div>
       <Header />
       <div className="absolute">
-        <img src="https://assets.nflxext.com/ffe/siteui/vlv3/e393bb3f-261f-43d1-99bb-16a157885615/web/IN-en-20260105-TRIFECTA-perspective_2802b120-4b8c-44a5-8fb9-617a728f4ec6_large.jpg" />
+        <img src={BACKGROUND_IMAGE_URL} />
       </div>
       <form
         className="w-4/12 relative m-auto bg-black/80 p-12 login-form  text-white rounded-xl"
