@@ -6,7 +6,7 @@ const SecondryContainer = () => {
   const moviesList = useSelector((store) => store.movies);
   return (
     <div className=" bg-black">
-      <div className="-mt-50 z-20 relative">
+      <div className="mt-0 z-20 relative">
         <MovieList title="Now Playing" movies={moviesList.nowPlayingMovies} />
         <MovieList title="Popular" movies={moviesList.popularMovies} />
         <MovieList

@@ -63,10 +63,10 @@ const Header = () => {
       });
   };
   return (
-    <div className="absolute py-2 bg-gradient-to-b from-black z-50 w-full flex justify-between">
-      <img className="w-45" src={LOGO_URL} alt="logo" />
+    <div className="absolute py-2 bg-linear-to-b from-black z-50 w-full flex flex-col md:flex-row justify-between">
+      <img className="w-45 mx-auto md:mx-0" src={LOGO_URL} alt="logo" />
       {user && (
-        <div className="flex p-2 relative align-bottom">
+        <div className="flex p-2 relative align-bottom justify-center">
           {gptSearch && (
             <select
               className="bg-gray-500 p-2 text-sm  h-fit text-white"

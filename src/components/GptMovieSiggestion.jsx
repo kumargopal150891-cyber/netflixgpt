@@ -11,7 +11,7 @@ export const GptMovieSiggestion = () => {
       {moviesNames.map((movie, index) => {
         return (
           <div>
-            <MovieList key={movie} title={movie} movies={moviesList?.[index]} />
+            <MovieList key={index} title={movie} movies={moviesList?.[index]} />
           </div>
         );
       })}

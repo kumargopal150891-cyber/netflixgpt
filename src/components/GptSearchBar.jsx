@@ -49,9 +49,9 @@ export const GptSearchBar = () => {
   };
   const selectedLang = useSelector((store) => store.config?.preferedLang);
   return (
-    <div className="  pt-[10%] flex justify-center">
+    <div className="  pt-[30%] md:pt-[10%] flex justify-center">
       <form
-        className="bg-black w-1/2 grid grid-cols-12"
+        className="bg-black md:w-1/2  grid grid-cols-12"
         onSubmit={(e) => e.preventDefault()}
       >
         <input
